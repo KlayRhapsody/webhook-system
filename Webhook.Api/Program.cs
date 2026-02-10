@@ -96,3 +96,5 @@ app.MapGet("/orders", async (WebhooksDbContext dbContext) =>
 .WithTags("Orders");
 
 app.Run();
+
+public partial class Program;

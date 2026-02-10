@@ -20,4 +20,7 @@
     <ProjectReference Include="..\Webhook.Contracts\Webhook.Contracts.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <InternalsVisibleTo Include="Webhook.Api.IntegrationTest" />  
+  </ItemGroup>
 </Project>

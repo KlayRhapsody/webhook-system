@@ -14,6 +14,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Webhook.Process", "Webhook.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Webhook.Contracts", "Webhook.Contracts\Webhook.Contracts.csproj", "{7374F463-36A9-4B9D-BA88-1F1DAE175C81}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Webhook.Api.IntegrationTest", "Webhook.Api.IntegrationTest\Webhook.Api.IntegrationTest.csproj", "{B036EED6-0766-4B2B-B92D-6704C1B6EB3A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -40,6 +42,10 @@ Global
 		{7374F463-36A9-4B9D-BA88-1F1DAE175C81}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7374F463-36A9-4B9D-BA88-1F1DAE175C81}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7374F463-36A9-4B9D-BA88-1F1DAE175C81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B036EED6-0766-4B2B-B92D-6704C1B6EB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B036EED6-0766-4B2B-B92D-6704C1B6EB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B036EED6-0766-4B2B-B92D-6704C1B6EB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B036EED6-0766-4B2B-B92D-6704C1B6EB3A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
